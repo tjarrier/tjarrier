@@ -47,8 +47,6 @@ En parallèle, je construis des systèmes LLM **à la main d'abord** pour compre
 ### 🌟 Projets
 
 - 🏊 **[data-triathlon](https://github.com/Triathlon-Club-Nantais/data-triathlon)** : indicateurs pour le CODIR de mon club de triathlon.
-- 📦 **[php-specification](https://github.com/tjarrier/php-specification)** : bibliothèque pour implémenter le *Specification Pattern* de manière fluide en PHP.
-- 🐳 **[symfony-docker-image-to-ci](https://github.com/tjarrier/symfony-docker-image-to-ci)** : image Docker prête pour la CI d'applications Symfony / React.
 
 ---
 
