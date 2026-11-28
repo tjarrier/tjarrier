@@ -1,34 +1,32 @@
 # Salut, je suis Thomas Jarrier 👋
 
-### 🛠 Engineering Manager & Lead Tech → Ingénieur IA
-**Backend & systèmes agentiques LLM** · Basé à **Nantes** 🇫🇷
+### 🤖 Lead GenAI Engineer · ex-Engineering Manager
+**Agents IA en production, évaluation & LLMOps** · Basé à **Nantes** 🇫🇷
 
-J'accompagne les équipes tech sur les problèmes complexes : refonte d'architectures, décisions techniques structurantes et intégration de l'IA générative en production. Aujourd'hui, je vais délibérément au **cœur technique de l'IA** — je construis des systèmes agentiques à la main pour en maîtriser les mécanismes, pas seulement les frameworks.
+9 ans d'expérience, dont 5 comme Engineering Manager chez **Anytime** (fintech), où j'ai managé 20 développeurs pendant que l'équipe tech passait de 3 à plus de 50 personnes. En 2026, j'ai choisi de revenir au **hands-on sur l'IA générative** : chez **Sopra Steria**, je mets en production des agents IA dans des contextes contraints (on-premise, modèles open-weight, code client qui ne sort pas), avec **l'évaluation et l'observabilité comme priorités**.
 
-> 💡 Ma conviction : **on apprend en construisant.** Chaque brique se valide par un build qui tourne et une éval mesurée — jamais par une doc lue.
+> 💡 Ma conviction : **on apprend en construisant.** Chaque brique se valide par un build qui tourne et une éval mesurée.
 
 ---
 
 ### 🚀 En bref
 
-- 🔭 **Aujourd'hui** : Engineering Manager chez **Anytime** (groupe Crédit Coopératif), en bascule vers un rôle d'**Ingénieur IA**.
-- 🤖 **Focus actuel** : conception de **systèmes agentiques LLM** — orchestration (LangGraph), outillage d'agents (MCP), et évaluation rigoureuse.
-- 🏗️ **Architecture** : Clean & Hexagonal Architecture, provider-agnostic, décisions tracées et argumentées.
-- 👨‍🏫 **Transmission** : ancien enseignant vacataire à l'IUT de Laval (React, Vue.js, développement mobile) et mentor d'équipes.
+- 🔭 **Aujourd'hui** : Lead GenAI Engineer chez **Sopra Steria** (Mia Software), lead technique de l'équipe IA (6 personnes) au sein d'un pôle de modernisation des SI legacy.
+- 🧪 **Focus** : agents **LangGraph** / **Deep Agents**, **MCP**, évaluation avec **Promptfoo**, tracing avec **Langfuse**, gateway **LiteLLM** on-premise.
+- 👥 **Avant** : Engineering Manager / Lead Dev chez **Anytime** (groupe Crédit Coopératif) : recrutement et onboarding en hypercroissance, architecture hexagonale, déploiement continu (15-20 mises en production par jour).
+- 🗣️ **Communauté** : co-organisateur des meetups **DevWithAI** à Nantes (lancement à venir).
 
 ---
 
-### 🤖 Ingénierie IA — ce que je construis
+### 🤖 Ce sur quoi je travaille
 
-Des systèmes LLM **codés à la main d'abord**, pour comprendre chaque abstraction avant de l'adopter :
+- **Modernisation COBOL par agents IA** : POC d'usine de modernisation sur du code protégé, avec modèles open-weight on-premise. Extraction de règles métier et rétro-documentation, avec gate humain (LangGraph, Deep Agents, FastAPI, Next.js).
+- **Évaluation** : une cinquantaine de cas de test Promptfoo (precision, recall, F1, métriques déterministes, LLM-as-judge), règles métier vérifiées contre le code par des règles déterministes.
+- **Assistant IA via MCP** branché sur une cartographie de SI stockée dans **Neo4j**.
+- **LLMOps** : LiteLLM déployé sur OpenShift (rotation des clés, caching, suivi des coûts par usage).
+- **Outillage agentique** : une cinquantaine de skills et une quinzaine d'agents pour l'équipe, packagés avec APM.
 
-- **Agents from scratch** : boucle **ReAct** sans framework (model + tool registry + gestion honnête des erreurs d'outil), tool-calling en *structured output* forcé.
-- **Orchestration** : **LangGraph** (StateGraph, reducers custom, edges conditionnelles), persistance & checkpointing (`SqliteSaver`), **Human-in-the-Loop** (`interrupt` / `resume`), streaming, routing superviseur.
-- **Outillage d'agents** : serveurs **MCP** (FastMCP) et clients, contrats de données **Pydantic** partagés, agents hybrides sync/async.
-- **Patterns avancés** : réimplémentation OSS du pattern *Claude Code* (**DeepAgents**) — FS virtuel, planning, sous-agents typés & superviseur.
-- **RAG** : indexation **Chroma** + embeddings, agent RAG câblé de bout en bout.
-- **Évaluation** : harness **LLM-as-judge** (rubric multi-critères, sortie structurée), calibration vs labels humains, gates de non-régression.
-- **Provider-agnostic** : OpenAI, **Google Gemini**, **Mistral** (angle RGPD/EU), modèles **locaux** (LM Studio) — approche *free-first*.
+En parallèle, je construis des systèmes LLM **à la main d'abord** pour comprendre chaque abstraction avant de l'adopter : boucle ReAct sans framework, LangGraph (checkpointing, Human-in-the-Loop, superviseur), serveurs MCP (FastMCP), RAG, harness LLM-as-judge.
 
 ---
 
@@ -36,29 +34,30 @@ Des systèmes LLM **codés à la main d'abord**, pour comprendre chaque abstract
 
 | Catégorie | Technologies & Outils |
 | :--- | :--- |
-| **IA / LLM** | ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) |
-| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=flat-square&logo=symfony&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) |
+| **IA / LLM** | ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square) ![LiteLLM](https://img.shields.io/badge/LiteLLM-1C3C3C?style=flat-square) ![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A?style=flat-square) ![Promptfoo](https://img.shields.io/badge/Promptfoo-1C3C3C?style=flat-square) ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) |
+| **Backend** | ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=flat-square&logo=symfony&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat-square&logo=php&logoColor=white) |
 | **Frontend** | ![Next.js](https://img.shields.io/badge/Next.js-black?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) |
-| **DevOps & Infra** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%23EE0000.svg?style=flat-square&logo=ansible&logoColor=white) |
-| **Leadership** | Roadmap & delivery · Décisions d'architecture · Mentoring & recrutement · Agile / DORA |
+| **Données** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) |
+| **DevOps & Infra** | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat-square&logo=kubernetes&logoColor=white) ![OpenShift](https://img.shields.io/badge/OpenShift-EE0000?style=flat-square&logo=redhatopenshift&logoColor=white) ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat-square&logo=gitlab&logoColor=white) ![Ansible](https://img.shields.io/badge/ansible-%23EE0000.svg?style=flat-square&logo=ansible&logoColor=white) |
+| **Architecture** | Clean Architecture · DDD · Hexagonale (Ports & Adapters) · Event-driven · ADR / RFC |
+| **Leadership** | Management d'équipe (20 devs) · Recrutement & onboarding · Coaching de juniors · Roadmap & delivery |
 
 ---
 
-### 🌟 Projets & réalisations
+### 🌟 Projets
 
-- 🤖 **Montée en compétence IA (build-driven)** : une série de projets d'ingénierie LLM construits brique par brique — prompting → agents from scratch → LangGraph → MCP → DeepAgents → harness d'éval. Chaque phase se clôt par un build qui tourne.
+- 🏊 **[data-triathlon](https://github.com/Triathlon-Club-Nantais/data-triathlon)** : indicateurs pour le CODIR de mon club de triathlon.
 - 📦 **[php-specification](https://github.com/tjarrier/php-specification)** : bibliothèque pour implémenter le *Specification Pattern* de manière fluide en PHP.
 - 🐳 **[symfony-docker-image-to-ci](https://github.com/tjarrier/symfony-docker-image-to-ci)** : image Docker prête pour la CI d'applications Symfony / React.
-- ⚙️ **Infrastructure as Code** : provisionnement **Terraform** et configuration **Ansible**.
 
 ---
 
 ### 🎯 Comment je travaille
 
-- **Comprendre en profondeur** — maîtriser le *pourquoi* et les mécanismes, jamais copier-coller à l'aveugle.
-- **Honnêteté technique** — un statut se prouve par le code, pas par une déclaration. Je distingue toujours ce qui est réellement construit de ce qui est cadré.
-- **Décisions tracées** — chaque choix d'architecture est argumenté et documenté.
-- **Bilingue** — français pour l'échange, anglais pour le technique (code, ADRs, identifiants).
+- **Mesurer avant d'affirmer** : une fonctionnalité IA n'est prête que si elle est évaluée et observable.
+- **Comprendre en profondeur** : maîtriser le *pourquoi* et les mécanismes, jamais copier-coller à l'aveugle.
+- **Décisions tracées** : chaque choix d'architecture est argumenté et documenté (ADR / RFC).
+- **Faire grandir l'équipe** : code review, montée en compétences, transmission (ancien enseignant vacataire à l'IUT de Laval).
 
 ---
 
