@@ -15,8 +15,8 @@ Résultats et statistiques de compétition pour mon club, le Triathlon Club Nant
 `FastAPI` `PostgreSQL` `Next.js`
 
 🧭 **Portulan** (dépôt privé)
-Cartographie de SI, analyse d'impact et aide à la migration.
-`TypeScript`
+Cartographie de SI, analyse d'impact et aide à la migration, avec des agents IA d'aide à la modernisation, du RAG et de la recherche sémantique.
+`TypeScript` `NestJS` `Next.js`
 
 ---
 
